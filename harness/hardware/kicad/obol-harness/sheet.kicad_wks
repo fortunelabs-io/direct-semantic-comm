@@ -92,9 +92,9 @@
 		(repeat 100)
 		(incry 50)
 	)
-	(tbtext "Date: ${ISSUE_DATE}"
+	(tbtext "Date/日期: ${ISSUE_DATE}"
 		(name "")
-		(pos 87 6.9)
+		(pos 87.5 6.9002)
 		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
@@ -108,10 +108,10 @@
 	)
 	(tbtext "${KICAD_VERSION}"
 		(name "")
-		(pos 109 4.1002)
+		(pos 109 3.6002)
 		(option page1only)
 		(font
-			(face "KiCad Font")
+			(face "JetBrains Mono Medium")
 		)
 		(comment "Kicad version")
 	)
@@ -121,27 +121,21 @@
 		(end 2 8.5)
 		(option page1only)
 	)
-	(tbtext "Rev: ${REVISION}"
+	(tbtext "Rev/版本: ${REVISION}"
 		(name "")
-		(pos 24 6.9)
+		(pos 25.5 10.4002)
 		(option page1only)
 		(font
 			(face "Noto Sans CJK HK") bold)
 	)
-	(tbtext "Size: ${PAPER}"
+	(tbtext "Size/图幅: ${PAPER}"
 		(name "")
-		(pos 109 6.9)
+		(pos 109 6.9002)
 		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
 		)
 		(comment "Paper format name")
-	)
-	(tbtext "Id: ${#}/${##}"
-		(name "")
-		(pos 24 4.1)
-		(option page1only)
-		(comment "Sheet id")
 	)
 	(line
 		(name "")
@@ -149,17 +143,17 @@
 		(end 2 12.5)
 		(option page1only)
 	)
-	(tbtext "Title: ${TITLE}"
+	(tbtext "Title/标题: ${TITLE}"
 		(name "")
-		(pos 109 10.2002)
+		(pos 109 10.2)
 		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
 			(size 2 2) bold italic)
 	)
-	(tbtext "File: ${FILENAME}"
+	(tbtext "File/文件: ${FILENAME}"
 		(name "")
-		(pos 109 14.3)
+		(pos 109 14.8)
 		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
@@ -167,13 +161,13 @@
 	)
 	(line
 		(name "")
-		(start 110 18.5)
-		(end 2 18.5)
+		(start 110 17.5002)
+		(end 2 17.5002)
 		(option page1only)
 	)
-	(tbtext "Sheet: ${SHEETPATH}"
+	(tbtext "Doc Number/文档编号: ${DOCNUM}"
 		(name "")
-		(pos 109 17)
+		(pos 60 15.0002)
 		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
@@ -181,14 +175,14 @@
 	)
 	(line
 		(name "")
-		(start 90 8.5)
-		(end 90 5.5)
+		(start 88 8.5002)
+		(end 88 5.5002)
 		(option page1only)
 	)
 	(line
 		(name "")
-		(start 26 8.5)
-		(end 26 2)
+		(start 60.5 8.5002)
+		(end 60.5 2.0002)
 		(option page1only)
 	)
 	(tbtext "© 2026 ${OWNER}\nCERN-OHL-S-2.0\n${REPO} \n@ ${GIT_HASH}\n"
@@ -202,12 +196,12 @@
 	(rect
 		(name "")
 		(start 60.489 34.0022)
-		(end 1.989 18.5022)
+		(end 1.989 17.5022)
 		(option page1only)
 	)
 	(bitmap
 		(name "")
-		(pos 85.489 27.0022)
+		(pos 85.489 26.5022)
 		(option page1only)
 		(scale 1)
 		(data "iVBORw0KGgoAAAANSUhEUgAAA+gAAAC9CAYAAAAgCFc9AAAACXBIWXMAAFxGAABcRgEUlENBAADK"
@@ -1127,12 +1121,60 @@
 	)
 	(tbtext "${ADDRESS}"
 		(name "")
-		(pos 108.989 20.002)
+		(pos 108.989 19.5022)
 		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
 			(size 1 1) bold
 			(color 11 61 145 1)
+		)
+	)
+	(line
+		(name "")
+		(start 60.489 17.5022)
+		(end 60.489 12.5022)
+	)
+	(line
+		(name "")
+		(start 25.989 12.5022)
+		(end 25.989 8.5022)
+	)
+	(tbtext "Author/编制"
+		(name "")
+		(pos 59.989 7.0022)
+		(font
+			(face "Noto Sans CJK HK")
+		)
+	)
+	(tbtext "Reviewer/审核"
+		(name "")
+		(pos 59.989 3.5022)
+		(font
+			(face "Noto Sans CJK HK")
+		)
+	)
+	(line
+		(name "")
+		(start 41.989 8.5022)
+		(end 41.989 5.5022)
+	)
+	(line
+		(name "")
+		(start 41.989 5.5022)
+		(end 41.989 2.0022)
+	)
+	(tbtext "${AUTHOR}"
+		(name "")
+		(pos 41.489 7.0022)
+		(font
+			(face "Noto Sans CJK HK")
+		)
+	)
+	(tbtext "${REVIEWER}"
+		(name "")
+		(pos 41.489 3.502)
+		(font
+			(face "Noto Sans CJK HK")
 		)
 	)
 )

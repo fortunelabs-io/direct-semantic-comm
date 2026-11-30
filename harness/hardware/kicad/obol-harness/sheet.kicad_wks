@@ -1140,14 +1140,16 @@
 	)
 	(tbtext "Author/编制"
 		(name "")
-		(pos 59.989 7.0022)
+		(pos 59.989 7.002)
+		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
 		)
 	)
 	(tbtext "Reviewer/审核"
 		(name "")
-		(pos 59.989 3.5022)
+		(pos 59.989 3.502)
+		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
 		)
@@ -1164,7 +1166,8 @@
 	)
 	(tbtext "${AUTHOR}"
 		(name "")
-		(pos 41.489 7.0022)
+		(pos 41.489 7.002)
+		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
 		)
@@ -1172,8 +1175,15 @@
 	(tbtext "${REVIEWER}"
 		(name "")
 		(pos 41.489 3.502)
+		(option page1only)
 		(font
 			(face "Noto Sans CJK HK")
 		)
+	)
+	(line
+		(name "")
+		(start 109.989 12.502)
+		(end 1.989 12.502)
+		(option page1only)
 	)
 )

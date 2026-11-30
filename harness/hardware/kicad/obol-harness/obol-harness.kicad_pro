@@ -637,6 +637,7 @@
   ],
   "text_variables": {
     "ADDRESS": "Unit 18, 2/F, Building 17W, Science Park, Hong Kong SAR",
+    "DOCNUM": "FLB-ESCP-2026-001-SCH-R1",
     "GIT-HASH": "local",
     "OWNER": "Fortunelabs Limited",
     "REPO": "fortunelabs-io/direct-semantic-communication"

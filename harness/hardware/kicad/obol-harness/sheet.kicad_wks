@@ -1130,13 +1130,15 @@
 	)
 	(line
 		(name "")
-		(start 60.489 17.5022)
-		(end 60.489 12.5022)
+		(start 60.489 17.502)
+		(end 60.489 12.502)
+		(option page1only)
 	)
 	(line
 		(name "")
-		(start 25.989 12.5022)
-		(end 25.989 8.5022)
+		(start 25.989 12.502)
+		(end 25.989 8.502)
+		(option page1only)
 	)
 	(tbtext "Author/编制"
 		(name "")
@@ -1156,13 +1158,15 @@
 	)
 	(line
 		(name "")
-		(start 41.989 8.5022)
-		(end 41.989 5.5022)
+		(start 41.989 8.502)
+		(end 41.989 5.502)
+		(option page1only)
 	)
 	(line
 		(name "")
-		(start 41.989 5.5022)
-		(end 41.989 2.0022)
+		(start 41.989 5.502)
+		(end 41.989 2.002)
+		(option page1only)
 	)
 	(tbtext "${AUTHOR}"
 		(name "")

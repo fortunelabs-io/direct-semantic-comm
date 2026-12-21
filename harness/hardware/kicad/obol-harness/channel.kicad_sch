@@ -3147,7 +3147,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680R"
 			(at 214.884 108.966 90)
 			(effects
 				(font
@@ -3550,7 +3550,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "390R"
+		(property "Value" "680R"
 			(at 209.804 232.41 90)
 			(effects
 				(font
@@ -4186,7 +4186,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "390R"
+		(property "Value" "680R"
 			(at 240.284 111.506 90)
 			(effects
 				(font
@@ -5376,7 +5376,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680R"
 			(at 212.344 229.616 90)
 			(effects
 				(font
@@ -5445,7 +5445,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680R"
 			(at 235.204 229.616 90)
 			(effects
 				(font
@@ -5780,7 +5780,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "390R"
+		(property "Value" "680R"
 			(at 212.344 111.506 90)
 			(effects
 				(font
@@ -6211,7 +6211,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "390R"
+		(property "Value" "680R"
 			(at 237.744 232.156 90)
 			(effects
 				(font
@@ -6487,7 +6487,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680R"
 			(at 237.744 108.966 90)
 			(effects
 				(font

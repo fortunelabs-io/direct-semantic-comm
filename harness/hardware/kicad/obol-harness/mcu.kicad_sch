@@ -953,6 +953,156 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "Jumper:Jumper_2_Open"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "JP"
+				(at 0 2.794 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Jumper_2_Open"
+				(at 0 -2.286 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" "~"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" "Jumper, 2-pole, open"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_keywords" "Jumper SPST"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "ki_fp_filters" "Jumper* TestPoint*2Pads* TestPoint*Bridge*"
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "Jumper_2_Open_0_0"
+				(circle
+					(center -2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 2.032 0)
+					(radius 0.508)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_0_1"
+				(arc
+					(start -1.524 1.27)
+					(mid 0 1.778)
+					(end 1.524 1.27)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "Jumper_2_Open_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 2.54)
+					(name "A"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 5.08 0 180)
+					(length 2.54)
+					(name "B"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "MCU_ST_STM32F4:STM32F411CEUx"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -2746,6 +2896,18 @@
 		)
 		(uuid 9541850f-44f4-4bf3-b9db-b744e5d424cc)
 	)
+	(rectangle
+		(start 12.7 140.97)
+		(end 67.31 182.88)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid f9fdff64-1015-47f4-9b44-e49b031dfa07)
+	)
 	(text "STM_32_RESET_BUTTON"
 		(exclude_from_sim no)
 		(at 24.13 89.154 0)
@@ -2796,6 +2958,18 @@
 			(justify left)
 		)
 		(uuid "ca690a8d-8e69-4832-80f8-f01eaaabee14")
+	)
+	(text "USB_DUF_TEST_POINT"
+		(exclude_from_sim no)
+		(at 23.368 181.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.254)
+				(bold yes)
+			)
+		)
+		(uuid "fa433bb9-bb25-4aaa-a3b4-cc1937749d86")
 	)
 	(junction
 		(at 33.02 29.21)
@@ -2900,6 +3074,12 @@
 		(uuid "9cce2590-9008-47b4-a3b8-ee969df245dc")
 	)
 	(junction
+		(at 86.36 72.39)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "9f22b789-d4c8-430b-b883-1743144c7e55")
+	)
+	(junction
 		(at 40.64 130.81)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2982,6 +3162,16 @@
 	(no_connect
 		(at 53.34 119.38)
 		(uuid "dd90aae9-fb01-4cab-b6f7-93c3ed9647f9")
+	)
+	(wire
+		(pts
+			(xy 40.64 156.21) (xy 40.64 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "01f86ef8-586d-4517-a7a6-47f4afb6334e")
 	)
 	(wire
 		(pts
@@ -3225,7 +3415,7 @@
 	)
 	(wire
 		(pts
-			(xy 88.9 72.39) (xy 107.95 72.39)
+			(xy 80.01 72.39) (xy 86.36 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3515,6 +3705,16 @@
 	)
 	(wire
 		(pts
+			(xy 86.36 72.39) (xy 86.36 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8b7f827b-5878-46a5-a873-a51d0fd919c5")
+	)
+	(wire
+		(pts
 			(xy 60.96 96.52) (xy 60.96 106.68)
 		)
 		(stroke
@@ -3662,6 +3862,16 @@
 			(type default)
 		)
 		(uuid "b4be5f53-161e-4061-8f3d-77a030fdf436")
+	)
+	(wire
+		(pts
+			(xy 86.36 72.39) (xy 107.95 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b51cf08d-d20c-4c1e-aac4-fbdee34508a1")
 	)
 	(wire
 		(pts
@@ -3865,6 +4075,16 @@
 	)
 	(wire
 		(pts
+			(xy 40.64 167.64) (xy 40.64 175.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ef46fd05-955a-41a9-8e39-f45202f6533a")
+	)
+	(wire
+		(pts
 			(xy 33.02 38.1) (xy 33.02 39.37)
 		)
 		(stroke
@@ -3943,6 +4163,16 @@
 		)
 		(uuid "191cd857-5668-48bf-9a20-3616bdb58839")
 	)
+	(label "BOOT0"
+		(at 40.64 175.26 90)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "20a9e150-10d4-451c-90c0-f1313607df72")
+	)
 	(label "OSC_OUT"
 		(at 57.15 29.21 180)
 		(effects
@@ -4012,6 +4242,16 @@
 			(justify left bottom)
 		)
 		(uuid "ad6029f6-6f85-4ae8-9857-2874e75daee6")
+	)
+	(label "BOOT0"
+		(at 86.36 64.77 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ba3a2f7d-e6e5-4e14-86b7-83fc5809117a")
 	)
 	(label "RESET"
 		(at 60.96 96.52 270)
@@ -4519,6 +4759,72 @@
 			(project "obol-harness"
 				(path "/2031076f-a030-48cb-8243-52971bb0e460/2f137330-8150-4f6b-abef-1305170251b4"
 					(reference "#PWR07")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 40.64 156.21 0)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1cfe6803-e348-4389-9096-7310241dfe0c")
+		(property "Reference" "#PWR067"
+			(at 40.64 160.02 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 40.64 151.13 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 40.64 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 40.64 156.21 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "1"
+			(uuid "7d3a1ceb-ed93-4517-b418-5039d0eead66")
+		)
+		(instances
+			(project "obol-harness"
+				(path "/2031076f-a030-48cb-8243-52971bb0e460/2f137330-8150-4f6b-abef-1305170251b4"
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -5123,7 +5429,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 88.9 76.2 0)
+		(at 80.01 76.2 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5131,7 +5437,7 @@
 		(dnp no)
 		(uuid "5fc4a97c-6e57-43a5-90d3-4a6fcb5b6890")
 		(property "Reference" "R103"
-			(at 82.296 74.9301 0)
+			(at 73.406 74.9301 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5140,7 +5446,7 @@
 			)
 		)
 		(property "Value" "10k"
-			(at 82.55 76.962 0)
+			(at 73.66 76.962 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5149,7 +5455,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 87.122 76.2 90)
+			(at 78.232 76.2 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5158,7 +5464,7 @@
 			)
 		)
 		(property "Datasheet" "~"
-			(at 88.9 76.2 0)
+			(at 80.01 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5167,7 +5473,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 88.9 76.2 0)
+			(at 80.01 76.2 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5388,6 +5694,76 @@
 			(project "obol-harness"
 				(path "/2031076f-a030-48cb-8243-52971bb0e460/2f137330-8150-4f6b-abef-1305170251b4"
 					(reference "SW101")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Jumper:Jumper_2_Open")
+		(at 40.64 162.56 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6ce62881-0443-4679-a71b-ce0c3b975406")
+		(property "Reference" "JP1"
+			(at 41.91 161.2899 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "Jumper_2_Open"
+			(at 41.91 163.8299 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" ""
+			(at 40.64 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 40.64 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Jumper, 2-pole, open"
+			(at 40.64 162.56 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(pin "2"
+			(uuid "6bf5242f-68ba-48c0-b116-77f6d0b4f619")
+		)
+		(pin "1"
+			(uuid "68517877-b087-4f30-8f07-996d48ae3ca0")
+		)
+		(instances
+			(project "obol-harness"
+				(path "/2031076f-a030-48cb-8243-52971bb0e460/2f137330-8150-4f6b-abef-1305170251b4"
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -6076,7 +6452,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 88.9 80.01 0)
+		(at 80.01 80.01 0)
 		(unit 1)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -6085,7 +6461,7 @@
 		(fields_autoplaced yes)
 		(uuid "9251c166-bec2-49a7-9386-0bba18df472c")
 		(property "Reference" "#PWR02"
-			(at 88.9 86.36 0)
+			(at 80.01 86.36 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6094,7 +6470,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 88.9 85.09 0)
+			(at 80.01 85.09 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6102,7 +6478,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 88.9 80.01 0)
+			(at 80.01 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6111,7 +6487,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 88.9 80.01 0)
+			(at 80.01 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6120,7 +6496,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 88.9 80.01 0)
+			(at 80.01 80.01 0)
 			(effects
 				(font
 					(size 1.27 1.27)

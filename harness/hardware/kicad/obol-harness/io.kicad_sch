@@ -1790,7 +1790,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Button_Switch_SMD:SW_Push_1P1T_NO_CK_KMR2"
 			(at 116.84 43.18 0)
 			(effects
 				(font

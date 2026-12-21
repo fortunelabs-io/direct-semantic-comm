@@ -7,7 +7,7 @@
 	(title_block
 		(title "Fortunelabs Obol Harness Board")
 		(date "2026-09-24")
-		(rev "V1")
+		(rev "0.3")
 		(company "Fortunelabs Limited")
 	)
 	(lib_symbols

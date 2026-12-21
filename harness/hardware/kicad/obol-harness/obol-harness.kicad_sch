@@ -6,8 +6,8 @@
 	(paper "A4")
 	(title_block
 		(title "Fortunelabs Obol Harness Board")
-		(date "2026-09-24")
-		(rev "0.3")
+		(date "2026-12-21")
+		(rev "0.4")
 		(company "Fortunelabs Limited")
 	)
 	(lib_symbols)
@@ -454,7 +454,7 @@
 				(justify right)
 			)
 		)
-		(pin "I2C_A_SCL" input
+		(pin "I2C_A_SCL" bidirectional
 			(at 107.95 90.17 90)
 			(uuid "87c3ff05-3922-47a6-a9b1-a34a7261e585")
 			(effects
@@ -464,7 +464,7 @@
 				(justify right)
 			)
 		)
-		(pin "I2C_A_SDA" input
+		(pin "I2C_A_SDA" bidirectional
 			(at 110.49 90.17 90)
 			(uuid "5005f27a-f69d-44a3-a258-53de098a8a72")
 			(effects
@@ -474,7 +474,7 @@
 				(justify right)
 			)
 		)
-		(pin "I2C_B_SCL" input
+		(pin "I2C_B_SCL" bidirectional
 			(at 127 109.22 0)
 			(uuid "21ae4147-7105-4ef8-b4e6-c0a36e798dfd")
 			(effects
@@ -484,7 +484,7 @@
 				(justify right)
 			)
 		)
-		(pin "I2C_B_SDA" input
+		(pin "I2C_B_SDA" bidirectional
 			(at 127 111.76 0)
 			(uuid "704d065d-e529-4966-bb07-5680afd2022d")
 			(effects
@@ -554,7 +554,7 @@
 				(justify right)
 			)
 		)
-		(pin "USB_DP" input
+		(pin "USB_DP" bidirectional
 			(at 69.85 93.98 180)
 			(uuid "0efbf5b4-2776-425b-a7de-05a29f43b623")
 			(effects
@@ -574,7 +574,7 @@
 				(justify left)
 			)
 		)
-		(pin "USB_DM" input
+		(pin "USB_DM" bidirectional
 			(at 69.85 91.44 180)
 			(uuid "a77cd913-d4d8-48df-aa30-ceb47e1662bc")
 			(effects
@@ -584,7 +584,7 @@
 				(justify left)
 			)
 		)
-		(pin "LED_HB" input
+		(pin "LED_HB" output
 			(at 104.14 120.65 270)
 			(uuid "e97c970e-c6f5-449b-921b-c066adf835d1")
 			(effects
@@ -604,7 +604,7 @@
 				(justify left)
 			)
 		)
-		(pin "LED_ACT" input
+		(pin "LED_ACT" output
 			(at 101.6 120.65 270)
 			(uuid "b24169e6-bdee-4105-92b3-325f2a744541")
 			(effects
@@ -614,7 +614,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPARE" input
+		(pin "SPARE" bidirectional
 			(at 106.68 120.65 270)
 			(uuid "f2f45cf3-2773-4242-bfda-4d13a2f7d5c5")
 			(effects
@@ -666,7 +666,7 @@
 				(justify left top)
 			)
 		)
-		(pin "USB_DP" input
+		(pin "USB_DP" bidirectional
 			(at 57.15 93.98 0)
 			(uuid "18999506-959e-4c01-84fb-66ba5be2c720")
 			(effects
@@ -676,7 +676,7 @@
 				(justify right)
 			)
 		)
-		(pin "USB_DM" input
+		(pin "USB_DM" bidirectional
 			(at 57.15 91.44 0)
 			(uuid "53fc4a82-95f1-43e6-a234-3b5f07a1d4ac")
 			(effects
@@ -686,7 +686,7 @@
 				(justify right)
 			)
 		)
-		(pin "VBUS_SENSE" input
+		(pin "VBUS_SENSE" output
 			(at 57.15 96.52 0)
 			(uuid "bb7fc276-604e-463f-8264-fb94f997f3ba")
 			(effects
@@ -737,7 +737,7 @@
 				(justify left top)
 			)
 		)
-		(pin "CNVR_A" input
+		(pin "CNVR_A" output
 			(at 133.35 68.58 180)
 			(uuid "2d521375-6678-44ba-814f-5119a65b111e")
 			(effects
@@ -747,7 +747,7 @@
 				(justify left)
 			)
 		)
-		(pin "CNVR_B" input
+		(pin "CNVR_B" output
 			(at 139.7 99.06 270)
 			(uuid "8f2cc5ab-f99c-4346-bfad-bdcdb14fa620")
 			(effects
@@ -757,7 +757,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C_A_SCL" input
+		(pin "I2C_A_SCL" bidirectional
 			(at 133.35 71.12 180)
 			(uuid "0bc6b8c8-7316-4aaa-be83-b84936001b70")
 			(effects
@@ -767,7 +767,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C_A_SDA" input
+		(pin "I2C_A_SDA" bidirectional
 			(at 133.35 73.66 180)
 			(uuid "1b7e0952-bd12-4044-96b9-781c39102bed")
 			(effects
@@ -777,7 +777,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C_B_SDA" input
+		(pin "I2C_B_SDA" bidirectional
 			(at 144.78 99.06 270)
 			(uuid "e5a2544b-927f-4f69-81eb-7986e62f172f")
 			(effects
@@ -787,7 +787,7 @@
 				(justify left)
 			)
 		)
-		(pin "I2C_B_SCL" input
+		(pin "I2C_B_SCL" bidirectional
 			(at 142.24 99.06 270)
 			(uuid "df6dd1f3-5d7d-4322-a94d-288d2b5afec2")
 			(effects
@@ -797,7 +797,7 @@
 				(justify left)
 			)
 		)
-		(pin "PHASE_A_BIT1" input
+		(pin "PHASE_A_BIT1" output
 			(at 133.35 78.74 180)
 			(uuid "9404d96f-caf5-47db-8f2c-a18c6ba486aa")
 			(effects
@@ -807,7 +807,7 @@
 				(justify left)
 			)
 		)
-		(pin "PHASE_A_BIT0" input
+		(pin "PHASE_A_BIT0" output
 			(at 133.35 76.2 180)
 			(uuid "100ca1b4-81dc-4f2a-8c1e-eee95f72f8fe")
 			(effects
@@ -817,7 +817,7 @@
 				(justify left)
 			)
 		)
-		(pin "PHASE_A_BIT2" input
+		(pin "PHASE_A_BIT2" output
 			(at 133.35 81.28 180)
 			(uuid "4f033a76-b397-4854-8252-f758e94bdaed")
 			(effects
@@ -827,7 +827,7 @@
 				(justify left)
 			)
 		)
-		(pin "PHASE_B_BIT2" input
+		(pin "PHASE_B_BIT2" output
 			(at 152.4 99.06 270)
 			(uuid "0c81eb1b-0bc1-44be-b4b7-3174b569e766")
 			(effects
@@ -837,7 +837,7 @@
 				(justify left)
 			)
 		)
-		(pin "PHASE_B_BIT1" input
+		(pin "PHASE_B_BIT1" output
 			(at 149.86 99.06 270)
 			(uuid "79d837ae-ab91-4651-84af-37833d1b8343")
 			(effects
@@ -847,7 +847,7 @@
 				(justify left)
 			)
 		)
-		(pin "PHASE_B_BIT0" input
+		(pin "PHASE_B_BIT0" output
 			(at 147.32 99.06 270)
 			(uuid "e0c1d188-6f9e-448f-aecc-0600e2265df6")
 			(effects
@@ -961,7 +961,7 @@
 				(justify left)
 			)
 		)
-		(pin "TRIG" input
+		(pin "TRIG" output
 			(at 133.35 140.97 180)
 			(uuid "053a9911-7f54-4da1-b9e3-7d98040620f0")
 			(effects
@@ -971,7 +971,7 @@
 				(justify left)
 			)
 		)
-		(pin "SPARE" input
+		(pin "SPARE" bidirectional
 			(at 133.35 133.35 180)
 			(uuid "6e662f55-5642-42e0-b3a6-7a0d53b880b2")
 			(effects

@@ -3148,12 +3148,12 @@
 		(uuid "b07aad08-b59a-4e6a-99cc-a57dd9862a28")
 	)
 	(no_connect
-		(at 107.95 102.87)
-		(uuid "bb64c67c-09b9-406c-9da5-06e1b7cc2699")
-	)
-	(no_connect
 		(at 143.51 69.85)
 		(uuid "c1d2ff3f-781d-4538-9186-897de5b73470")
+	)
+	(no_connect
+		(at 143.51 67.31)
+		(uuid "cf81a33f-8b27-4903-8aa6-0a0f4042a4c6")
 	)
 	(no_connect
 		(at 107.95 107.95)
@@ -3845,6 +3845,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 102.87) (xy 102.87 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ab7ee893-1615-4b56-8186-c90767e189a6")
+	)
+	(wire
+		(pts
 			(xy 143.51 100.33) (xy 171.45 100.33)
 		)
 		(stroke
@@ -3892,16 +3902,6 @@
 			(type default)
 		)
 		(uuid "bf323a08-a391-45f0-800f-6b81d1948667")
-	)
-	(wire
-		(pts
-			(xy 143.51 67.31) (xy 148.59 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bf5c7798-9cea-45b1-b262-969a4060088e")
 	)
 	(wire
 		(pts
@@ -4283,6 +4283,17 @@
 		)
 		(uuid "e343a470-ccad-45b3-8d9b-7a89104793b6")
 	)
+	(hierarchical_label "TRIG"
+		(shape input)
+		(at 102.87 102.87 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "055d664e-1c47-4361-9e4f-e97a8016d013")
+	)
 	(hierarchical_label "VBUS_SENSE"
 		(shape input)
 		(at 148.59 90.17 0)
@@ -4469,17 +4480,6 @@
 			(justify left)
 		)
 		(uuid "e3b91cb4-87c4-4a29-94bf-718f2102233f")
-	)
-	(hierarchical_label "TRIG"
-		(shape input)
-		(at 148.59 67.31 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left)
-		)
-		(uuid "eae94c71-d0f8-456b-8526-9f7f34b0e766")
 	)
 	(hierarchical_label "PHASE_B_BIT1"
 		(shape input)

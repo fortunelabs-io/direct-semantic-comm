@@ -6,8 +6,8 @@
 	(paper "A3")
 	(title_block
 		(title "Fortunelabs Obol Harness Board")
-		(date "2026-09-24")
-		(rev "0.3")
+		(date "2026-12-21")
+		(rev "0.4")
 		(company "Fortunelabs Limited")
 	)
 	(lib_symbols
@@ -1299,6 +1299,19 @@
 		)
 		(uuid "6e5fe510-6742-4724-bcec-0f534c9b057c")
 	)
+	(text "Keep the remote sense symmetrical with 390 ohm bias and 120/100 ohm termination on the both sides\n"
+		(exclude_from_sim no)
+		(at 224.028 130.048 0)
+		(effects
+			(font
+				(face "Noto Sans CJK HK")
+				(size 1.524 1.524)
+				(bold yes)
+				(color 194 0 0 1)
+			)
+		)
+		(uuid "7bec8848-201a-4356-8f75-9fece6644fc5")
+	)
 	(text "I2C_CHANNEL_A"
 		(exclude_from_sim yes)
 		(at 13.208 145.796 0)
@@ -1311,6 +1324,45 @@
 			(justify left)
 		)
 		(uuid "96ce0405-208c-4226-9b21-43452a9fcf99")
+	)
+	(text "远端 HLD 保持对称，配 390 欧姆偏置和 120/100 欧姆终端"
+		(exclude_from_sim no)
+		(at 222.758 135.636 0)
+		(effects
+			(font
+				(face "Noto Sans CJK HK")
+				(size 2.54 2.54)
+				(bold yes)
+				(color 194 0 0 1)
+			)
+		)
+		(uuid "a0a84f3e-8c20-4206-b2e2-23fa642482b3")
+	)
+	(text "远端 HLD 保持对称，配 390 欧姆偏置和 120/100 欧姆终端"
+		(exclude_from_sim no)
+		(at 222.25 255.524 0)
+		(effects
+			(font
+				(face "Noto Sans CJK HK")
+				(size 2.54 2.54)
+				(bold yes)
+				(color 194 0 0 1)
+			)
+		)
+		(uuid "d1aa342f-a552-4f52-a96b-9661cdc3468c")
+	)
+	(text "Keep the remote sense symmetrical with 390 ohm bias and 120/100 ohm termination on the both sides"
+		(exclude_from_sim no)
+		(at 223.012 250.698 0)
+		(effects
+			(font
+				(face "Noto Sans CJK HK")
+				(size 1.524 1.524)
+				(bold yes)
+				(color 194 0 0 1)
+			)
+		)
+		(uuid "e7be1aaf-d970-4f81-951c-a98f21b12a69")
 	)
 	(junction
 		(at 62.23 250.19)
@@ -3095,7 +3147,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680R"
 			(at 214.884 108.966 90)
 			(effects
 				(font
@@ -3490,7 +3542,7 @@
 		(dnp no)
 		(uuid "26c0701d-d5f0-4f70-963e-9bbae71cc90e")
 		(property "Reference" "R455"
-			(at 209.804 235.204 90)
+			(at 209.804 237.998 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -3498,8 +3550,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 209.804 229.616 90)
+		(property "Value" "680R"
+			(at 209.804 232.41 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4126,7 +4178,7 @@
 		(dnp no)
 		(uuid "4763927b-777c-4a1a-9b2f-849dc731f32a")
 		(property "Reference" "R408"
-			(at 240.284 114.554 90)
+			(at 240.284 117.094 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -4134,8 +4186,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 240.284 108.966 90)
+		(property "Value" "680R"
+			(at 240.284 111.506 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5324,7 +5376,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680R"
 			(at 212.344 229.616 90)
 			(effects
 				(font
@@ -5393,7 +5445,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680R"
 			(at 235.204 229.616 90)
 			(effects
 				(font
@@ -5720,7 +5772,7 @@
 		(dnp no)
 		(uuid "a4fa3c5c-1afb-4f06-ac16-23985508809d")
 		(property "Reference" "R405"
-			(at 212.344 114.554 90)
+			(at 212.344 117.094 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -5728,8 +5780,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 212.344 108.966 90)
+		(property "Value" "680R"
+			(at 212.344 111.506 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6151,7 +6203,7 @@
 		(dnp no)
 		(uuid "d042593e-f11c-47e0-b3e4-e3188f5da44b")
 		(property "Reference" "R458"
-			(at 237.744 235.204 90)
+			(at 237.744 237.744 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6159,8 +6211,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
-			(at 237.744 229.616 90)
+		(property "Value" "680R"
+			(at 237.744 232.156 90)
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -6435,7 +6487,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "680R"
 			(at 237.744 108.966 90)
 			(effects
 				(font

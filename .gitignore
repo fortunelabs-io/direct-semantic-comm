@@ -19,3 +19,17 @@ Thumbs.db
 # .claude/settings.json is shared configuration and tracked when it exists.
 # The .local variant is machine-specific.
 .claude/settings.local.json
+
+# --- Build output ---
+# scripts/export-sch.sh writes the schematic PDF here, stamped with the release
+# tag and the commit hash that produced it, and marked -dirty when the tree
+# carries uncommitted changes. It is derived from tracked source by a pinned
+# exporter, so any commit can regenerate its own copy; tracking it would put the
+# same drawing in two places, which is the failure the git SOP exists to
+# prevent. The fabricator deliverables under harness/hardware/fab/ are tracked
+# instead, and harness/.gitignore states why.
+#
+# This rule sits at the root rather than in harness/.gitignore, against the
+# scope note above, because the script resolves out/ from the repository root
+# and a rule under harness/ cannot match it.
+out/
